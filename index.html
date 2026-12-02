@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    
+    const ACTIVE_PIXEL_ID = "000000000000000"; 
+    if (ACTIVE_PIXEL_ID && ACTIVE_PIXEL_ID !== "000000000000000") {
+      fbq('init', ACTIVE_PIXEL_ID);
+      fbq('track', 'PageView');
+    }
+  </script>
+
+  <!-- SEO 標題與標籤  -->
+  <title>AE888 | Trang Chủ Đăng Ký & Đăng Nhập Đá Gà SV388 Uy Tín 2026</title>
+  <meta name="description" content="AE888 - Nhà cái cá cược trực tuyến hàng đầu Châu Á. Trực tiếp đá gà Thomo CPC7, CPC9, casino online, thể thao SABA, nạp rút siêu tốc không bị chặn 2026.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  
+  <link rel="icon" href="AElogo.ico" type="image/x-icon">
+
+  <!-- 字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700;1,900&family=Noto+Sans+SC:wght@400;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f8f9fa;                        
+      --panel: rgba(255, 255, 255, 0.95);   
+      --panel-solid: #ffffff;               
+
+      --pink: #d91b24;                      
+      --purple: #b30f17;                    
+      --magenta: #d91b24;                  
+      --gold: #d4a017;                     
+      --text: #1f2937;                      
+      --muted: #4b5563;                     
+      --line: rgba(217, 27, 36, 0.15);     
+      --nav-height: 64px;
+      --logo-height-pc: 40px;
+      --logo-height-mobile: 30px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Rajdhani", "Noto Sans SC", sans-serif;
+      overflow-x: hidden;
+      position: relative;
+      padding-top: var(--nav-height);
+    }
+
+    .bg-city {
+      display: none !important;
+    }
+
+    .bg-overlay {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background: radial-gradient(circle at 50% -10%, rgba(217, 27, 36, 0.06) 0%, rgba(212, 160, 23, 0.03) 45%, transparent 80%);
+    }
+
+    .grid-bg {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background-image: 
+        linear-gradient(rgba(217, 27, 36, 0.04) 1px, transparent 1px), 
+        linear-gradient(90deg, rgba(217, 27, 36, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .scan {
+      position: fixed; inset: 0; z-index: 2; pointer-events: none; opacity: 0.08;
+      background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.04) 0 1px, transparent 1px 3px);
+    }
+
+    #cursor-glow {
+      position: fixed; width: 420px; height: 420px; border-radius: 50%;
+      pointer-events: none; z-index: 1;
+      background: radial-gradient(circle, rgba(217, 27, 36, 0.10) 0%, rgba(212, 160, 23, 0.06) 40%, transparent 70%);
+      transform: translate(-50%, -50%);
+      transition: opacity 0.3s;
+    }
+
+    .wrap { position: relative; z-index: 3; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; height: var(--nav-height);
+      z-index: 999; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      background: rgba(255, 255, 255, 0.94); border-bottom: 1px solid rgba(0,0,0,0.06);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    .nav-in {
+      max-width: 1180px; height: 100%; margin: 0 auto; padding: 0 20px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo-box { display: flex; align-items: center; cursor: pointer; text-decoration: none; }
+    .logo-img { height: var(--logo-height-pc); width: auto; max-width: 220px; object-fit: contain; display: block; }
+    .logo-fallback { display: none; align-items: center; gap: 8px; font-family: "Chakra Petch"; font-weight: 700; font-style: italic; font-size: 1.25rem; color: #111827; }
+    .logo-fallback .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 12px var(--pink); }
+
+    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-links a { color: #374151; text-decoration: none; font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; transition: 0.2s; }
+    .nav-links a:hover { color: var(--pink); }
+
+    .btn-nav-reg {
+      background: linear-gradient(120deg, var(--pink), var(--purple)) !important;
+      color: #ffffff !important;
+      padding: 9px 22px !important;
+      font-size: 0.88rem !important;
+      box-shadow: 0 0 14px rgba(217, 27, 36, 0.35) !important;
+    }
+
+    .menu-toggle {
+      display: none; 
+      background: #ffffff; 
+      border: 1.5px solid #d1d5db;
+      color: #374151; 
+      font-family: "Chakra Petch", sans-serif; 
+      font-weight: 700;
+      font-size: 0.85rem; 
+      padding: 5px 10px; 
+      cursor: pointer; 
+      border-radius: 4px;
+      line-height: 1; 
+      align-items: center; 
+      gap: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .mobile-menu {
+      display: none; position: fixed; top: var(--nav-height); left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.98); border-bottom: 2px solid var(--pink);
+      padding: 20px; z-index: 998; backdrop-filter: blur(20px);
+      flex-direction: column; gap: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    .mobile-menu.active { display: flex; }
+    .mobile-menu a {
+      color: var(--text); text-decoration: none; font-size: 1.1rem;
+      font-weight: 700; font-family: "Chakra Petch"; padding: 8px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .mobile-actions { display: none; }
+     @media (max-width: 768px) {
+      .nav-links { display: none !important; }
+      .mobile-actions { display: flex !important; align-items: center !important; gap: 10px !important; }
+      .nav-in { padding: 0 14px !important; }
+      .logo-img { height: var(--logo-height-mobile); }
+      .btn-nav-reg { padding: 7px 14px !important; font-size: 0.82rem !important; }
+      .menu-toggle { display: inline-flex !important; }
+    }
+
+    .btn {
+      position: relative; display: inline-flex; align-items: center; justify-content: center;
+      font-family: "Chakra Petch"; font-weight: 700; font-style: italic; letter-spacing: 0.5px;
+      text-transform: uppercase; text-decoration: none; cursor: pointer; border: none;
+      clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+      transition: 0.22s;
+    }
+    .btn-primary {
+       background: linear-gradient(120deg, var(--pink), var(--purple));
+       color: #ffffff !important;
+       font-weight: 900;
+       box-shadow: 0 0 22px rgba(217, 27, 36, 0.45);
+       padding: 12px 24px;
+       font-size: 0.95rem;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 32px rgba(217, 27, 36, 0.7); }
+    .btn-ghost {
+      background: #ffffff !important; 
+      color: var(--pink) !important;
+      border: 1.5px solid var(--pink) !important; 
+      padding: 11px 22px; 
+      font-size: 0.95rem;
+      box-shadow: 0 2px 8px rgba(217, 27, 36, 0.08);
+    }
+    .btn-ghost:hover { 
+      background: rgba(217, 27, 36, 0.06) !important; 
+    }
+    .btn-large {
+      width: 100%; max-width: 440px; padding: 16px 32px; font-size: 1.15rem; margin: 0 auto;
+      animation: btnPulse 2s ease-in-out infinite;
+    }
+    @keyframes btnPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 16px rgba(217, 27, 36, 0.35); }
+      50% { transform: scale(1.03); box-shadow: 0 0 32px rgba(217, 27, 36, 0.7); }
+    }
+ 
+    .carousel-container {
+      position: relative;
+      width: 100%;
+      max-width: 1020px;
+      margin: 16px auto 14px;
+      border: 1.5px solid rgba(217, 27, 36, 0.2);
+      border-radius: 8px;
+      background: #ffffff;
+      overflow: hidden;
+      touch-action: pan-y;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    .carousel-track {
+      display: flex;
+      width: 100%;
+      transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+      cursor: grab;
+    }
+    .carousel-track.is-dragging {
+      transition: none !important;
+      cursor: grabbing;
+    }
+    .carousel-slide {
+      min-width: 100%;
+      width: 100%;
+      flex-shrink: 0;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .carousel-slide img {
+      width: 100%;
+      height: auto;
+      display: block;
+      pointer-events: none;
+    }
+    .carousel-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 5;
+    }
+    .carousel-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.2); cursor: pointer; transition: 0.2s; }
+    .carousel-dot.active { background: var(--pink); box-shadow: 0 0 8px rgba(217, 27, 36, 0.5); width: 22px; border-radius: 4px; }
+
+    header { padding: 10px 0 24px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px; font-family: "Chakra Petch";
+      font-size: 0.76rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--pink);
+      border: 1px solid var(--line); padding: 5px 14px; border-radius: 40px;
+      background: rgba(217, 27, 36, 0.05); margin-bottom: 8px;
+    }
+    .badge .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 8px var(--pink); }
+
+    h1 {
+      font-family: "Chakra Petch", "Noto Sans SC"; font-weight: 900; font-style: italic;
+      line-height: 1.1; font-size: clamp(2rem, 5.2vw, 3.5rem); margin: 6px 0;
+    }
+    h1 .l1 { display: block; color: #111827; }
+    h1 .l2 {
+      display: block;
+      background: linear-gradient(90deg, #d91b24, #d4a017);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .sub { max-width: 720px; margin: 8px auto 0; color: #4b5563; font-size: 1rem; font-weight: 500; line-height: 1.5; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; align-items: center; margin-top: 18px; width: 100%; }
+
+    .marquee-container {
+      margin: 22px auto 0; max-width: 1020px; overflow: hidden;
+      border: 1px solid var(--line); background: #ffffff;
+      padding: 9px 0; position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .marquee-inner { display: flex; width: max-content; }
+    .marquee-group {
+      display: flex; gap: 30px; align-items: center; white-space: nowrap;
+      animation: marqueeRun 24s linear infinite;
+      font-family: "Chakra Petch"; font-weight: 700; font-style: italic; font-size: 0.85rem; color: #374151;
+      padding-right: 30px;
+    }
+    .marquee-group i { color: var(--gold); font-style: normal; }
+    @keyframes marqueeRun { 0% { transform: translateX(0%); } 100% { transform: translateX(-100%); } }
+
+    .stats { display: flex; justify-content: center; margin-top: 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .stat { padding: 14px 28px; border-right: 1px solid var(--line); text-align: center; }
+    .stat:last-child { border-right: none; }
+    .stat .n { font-family: "Chakra Petch"; font-weight: 700; font-style: italic; font-size: 1.6rem; color: var(--gold); line-height: 1; }
+    .stat .t { color: #4b5563; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-top: 4px; }
+
+    .toc {
+      max-width: 1020px; 
+      margin: 22px auto 0; 
+      background: #ffffff;
+      border: 1.5px solid rgba(217, 27, 36, 0.2); 
+      padding: 20px 18px 24px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .toc-title { 
+      font-family: "Chakra Petch", sans-serif; 
+      font-weight: 700; 
+      font-size: 0.95rem; 
+      letter-spacing: 1.5px; 
+      color: var(--pink); 
+      margin-bottom: 16px; 
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .toc-title::before, .toc-title::after {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+    }
+    
+    .toc-grid { 
+      display: grid; 
+      grid-template-columns: repeat(4, 1fr); 
+      gap: 12px; 
+    }
+    .toc-grid a {
+      display: flex; 
+      align-items: center; 
+      justify-content: flex-start; 
+      text-align: left;
+      gap: 10px;
+      text-decoration: none; 
+      font-family: "Chakra Petch", "Noto Sans SC", sans-serif; 
+      font-weight: 700; 
+      font-size: 0.85rem;
+      color: #374151; 
+      background: #ffffff; 
+      border: 1px solid rgba(212, 160, 23, 0.28);
+      padding: 10px 14px; 
+      min-height: 52px; 
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+      transition: all 0.22s ease;
+      word-break: keep-all;
+    }
+    .toc-grid a i {
+      color: var(--gold);
+      font-style: normal;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+      width: 12px;               
+      display: inline-block;
+      text-align: center;
+    }
+    .toc-grid a:hover { 
+      border-color: var(--pink); 
+      color: #ffffff; 
+      background: linear-gradient(120deg, var(--pink), var(--purple)); 
+      box-shadow: 0 4px 14px rgba(217, 27, 36, 0.25);
+      transform: translateY(-2px); 
+    }
+    .toc-grid a:hover i {
+      color: #ffffff;
+    }
+
+    section { padding: 24px 0; position: relative; scroll-margin-top: calc(var(--nav-height) + 8px); }
+    .eyebrow { font-family: "Chakra Petch"; font-weight: 600; font-size: 0.8rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pink); margin-bottom: 8px; }
+    h2 { font-family: "Chakra Petch", "Noto Sans SC"; font-weight: 700; font-style: italic; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; color: #111827; }
+    h2 em { font-style: italic; color: var(--gold); }
+    .sec-head { margin-bottom: 24px; max-width: 680px; }
+    #about .sec-head { max-width: 960px; }
+
+    .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .game {
+      position: relative; border: 1px solid #e5e7eb; overflow: hidden;
+      text-decoration: none; color: var(--text); background: var(--panel-solid);
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+      transition: 0.25s; cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .game:hover { transform: translateY(-4px); border-color: var(--pink); box-shadow: 0 8px 24px rgba(217, 27, 36, 0.18); }
+    .cover {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.3s;
+    }
+    .game:hover .cover img { transform: scale(1.05); }
+    .cover .glyph { display: none; width: 100%; height: 100%; font-family: "Chakra Petch"; font-weight: 700; font-style: italic; font-size: 2.5rem; color: #111827; align-items: center; justify-content: center; }
+    .game-body { padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; background: var(--panel-solid); }
+    .game-body h3 { font-family: "Chakra Petch", "Noto Sans SC"; font-size: 1.05rem; color: #111827; }
+    .game-body .genre { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; font-weight: 700; margin-top: 2px; }
+    .play { font-family: "Chakra Petch"; font-weight: 700; font-size: 0.82rem; color: var(--pink); }
+
+    .feat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .feat {
+      display: grid; grid-template-columns: 44px 1fr; gap: 10px 14px; align-items: center;
+      color: var(--text); background: var(--panel-solid); border: 1px solid #e5e7eb; padding: 20px 18px;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+      transition: 0.2s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .feat:hover { border-color: var(--gold); }
+    .feat-svg { width: 42px; height: 42px; stroke: var(--gold); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .feat h3 { font-family: "Chakra Petch", "Noto Sans SC"; font-weight: 700; font-size: 1.02rem; color: #111827; }
+    .feat p { color: var(--muted); font-size: 0.88rem; line-height: 1.5; grid-column: 1 / -1; }
+
+    .infotable {
+      max-width: 860px; border: 1px solid #e5e7eb; background: var(--panel-solid);
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+    }
+    .inforow { display: grid; grid-template-columns: 220px 1fr; border-bottom: 1px solid #e5e7eb; }
+    .inforow:last-child { border-bottom: none; }
+    .infolabel {
+      padding: 14px 18px; font-family: "Chakra Petch", "Noto Sans SC"; font-weight: 700;
+      font-size: 0.84rem; letter-spacing: 1px; text-transform: uppercase; color: var(--pink);
+      border-right: 1px solid #e5e7eb; display: flex; align-items: center;
+    }
+    .infoval { padding: 14px 18px; color: var(--text); font-size: 0.95rem; display: flex; align-items: center; }
+
+    .prose { max-width: 880px; text-align: left; }
+    .prose h3 {
+      font-family: "Chakra Petch", "Noto Sans SC"; font-weight: 700; font-size: 1.25rem;
+      color: var(--gold); margin: 28px 0 10px;
+    }
+    .prose p {
+      color: #374151; line-height: 1.8; margin-bottom: 16px; font-size: 0.96rem;
+    }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item {
+      display: block; color: var(--text); background: var(--panel-solid); border: 1px solid #e5e7eb;
+      padding: 18px 20px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+      transition: 0.2s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .faq-item:hover { border-color: var(--pink); }
+    .faq-item h3 { font-family: "Chakra Petch", "Noto Sans SC"; font-size: 1.05rem; margin-bottom: 6px; color: #111827; }
+    .faq-item p { color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+
+    .final-cta {
+      background: linear-gradient(135deg, #ffffff, #fff5f5);
+      border: 1.5px solid rgba(217, 27, 36, 0.2); padding: 48px 24px; text-align: center;
+      clip-path: polygon(0 20px, 20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .final-cta h2 { font-size: clamp(1.5rem, 5.5vw, 2.3rem); line-height: 1.25; margin-bottom: 12px; color: #111827; }
+    .final-cta p { color: var(--muted); font-size: 1rem; max-width: 600px; margin: 0 auto 24px; }
+
+    footer { border-top: 1px solid rgba(0,0,0,0.08); padding: 36px 0; text-align: center; color: var(--muted); font-size: 0.85rem; background: #ffffff; }
+    .f-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+    .f-links a { color: var(--muted); text-decoration: none; font-weight: 600; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.5px; transition: 0.2s; }
+    .f-links a:hover { color: var(--pink); }
+
+    .back-to-top {
+      position: fixed; bottom: 24px; right: 20px; width: 48px; height: 48px;
+      border-radius: 50%; background: #ffffff; border: 1.5px solid var(--pink);
+      color: var(--pink); cursor: pointer !important; display: flex; align-items: center;
+      justify-content: center; z-index: 99999 !important; opacity: 0; pointer-events: none;
+      transform: translateY(16px); transition: all 0.28s;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    }
+    .back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .back-to-top:hover { background: var(--pink); color: #ffffff; }
+    .back-to-top svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 2.5; }
+
+    @media (max-width: 768px) {
+      .cta-row { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+      .cta-row .btn { width: 100% !important; padding: 11px 4px !important; font-size: 0.8rem !important; }
+      
+      .stats {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 4px !important;
+        padding: 12px 4px !important;
+        margin-top: 14px;
+      }
+      .stat {
+        padding: 6px 2px !important;
+      }
+      .stat .n {
+        font-size: 1.25rem !important;
+        white-space: nowrap !important;
+      }
+      .stat .t {
+        font-size: 0.68rem !important;
+        letter-spacing: 0px !important;
+        line-height: 1.25 !important;
+        word-break: keep-all !important;
+        overflow-wrap: normal !important;
+      }
+
+      .toc-grid { 
+        grid-template-columns: repeat(2, 1fr) !important; 
+        gap: 8px !important;
+      }
+      .toc-grid a {
+        justify-content: flex-start !important; 
+        text-align: left !important;
+        padding: 10px 10px !important;         
+        font-size: 0.78rem !important;
+        line-height: 1.25 !important;
+        min-height: 50px !important;
+        gap: 6px !important;
+      }
+
+      .games { grid-template-columns: 1fr; gap: 12px; }
+      .feat-grid { grid-template-columns: 1fr; gap: 10px; }
+      .inforow { grid-template-columns: 1fr; }
+      .infolabel { border-right: none; padding: 10px 14px 2px; }
+      .infoval { padding: 0 14px 10px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-overlay"></div>
+  <div class="grid-bg"></div>
+  <div class="scan"></div>
+  <div id="cursor-glow"></div>
+ 
+  <!-- 頂部導航 -->
+  <nav>
+    <div class="nav-in">
+      <a class="logo-box" href="javascript:void(0);" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+        <img src="logo.png" alt="AE888 Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="logo-fallback"><span class="dot"></span><span>AE888</span></span>
+      </a>
+
+      <!-- 電腦導航 -->
+      <div class="nav-links">
+        <a href="./games/">Trò Chơi</a>
+        <a href="./features/">Khuyến Mãi</a>
+        <a href="./guides/">Hướng Dẫn</a>
+        <a href="./faq/">Hỏi Đáp</a>
+        <a class="btn btn-nav-reg track-outbound" href="javascript:void(0);">ĐĂNG KÝ</a>
+      </div>
+
+      <!-- 手機功能按鈕 -->
+      <div class="mobile-actions">
+        <a class="btn btn-nav-reg track-outbound" href="javascript:void(0);">ĐĂNG KÝ</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span>MENU</span> <span>☰</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 手機選單 -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="./games/">Trò Chơi (Game Đại Sảnh)</a>
+    <a href="./features/">Khuyến Mãi (Ưu Đãi Hot)</a>
+    <a href="./guides/">Hướng Dẫn (Kinh Nghiệm)</a>
+    <a href="./faq/">Hỏi Đáp & VIP</a>
+    <a class="btn btn-primary track-outbound" style="width:100%; margin-top:8px;" href="javascript:void(0);">ĐĂNG KÝ NGAY ›</a>
+  </div>
+
+  <!-- 首頁主視覺 -->
+  <header>
+    <div class="wrap">
+      
+      <div class="carousel-container" id="heroCarousel">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Banner -->
+          <div class="carousel-slide">
+            <img src="A1.webp" alt="Trực Tiếp Đá Gà CPC7 và CPC9">
+          </div>
+          <!-- Banner -->
+          <div class="carousel-slide">
+            <img src="A2.webp" alt="Đại Chiến Ngoại Hạng Anh">
+          </div>
+          <!-- Banner -->
+          <div class="carousel-slide">
+            <img src="A3.webp" alt="Nạp Rút USDT Siêu Ưu Đãi">
+          </div>
+          <!-- Banner -->
+          <div class="carousel-slide">
+            <img src="A4.webp" alt="Đại Chiến Ngoại Hạng Anh">
+          </div>
+          
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+
+      <div class="badge">
+        <span class="pulse"></span>
+        <span>NHÀ CÁI ĐÁ GÀ & CASINO UY TÍN SỐ 1 VIỆT NAM</span>
+      </div>
+
+      <h1>
+        <span class="l1">TRANG CHỦ AE888 CHÍNH THỨC</span>
+        <span class="l2">ĐÁ GÀ THOMO & CASINO ONLINE</span>
+      </h1>
+
+      <p class="sub">
+        Đăng ký AE888 nhận ngay khuyến mãi nạp đầu 100%. Trực tiếp đá gà Thomo CPC7, CPC9 độc quyền, sảnh cá cược thể thao SABA, casino Sexy Gaming và nạp rút 2 phút an toàn tuyệt đối.
+      </p>
+
+      <!-- 首屏 CTA -->
+      <div class="cta-row">
+        <a class="btn btn-primary track-outbound" href="javascript:void(0);">NHẬN THƯỞNG 100K ›</a>
+        <a class="btn btn-ghost" href="./features/">XEM KHUYẾN MÃI</a>
+      </div>
+
+      <!-- 跑馬 -->
+      <div class="marquee-container">
+        <div class="marquee-inner">
+          <div class="marquee-group">
+            <span>Đá Gà Thomo Trực Tiếp <i>◆</i> Nạp Đầu Thưởng 120% <i>◆</i> Rút Tiền Siêu Tốc 2 Phút <i>◆</i> Hỗ Trợ 24/7 Ngân Hàng & Ví MoMo <i>◆</i> Bảo Mật Tuyệt Đối <i>◆</i></span>
+            <span>Sảnh Cược Thể Thao Uy Tín <i>◆</i> Casino Trực Tuyến Sexy Baccarat <i>◆</i> Hoàn Trả Không Giới Hạn 1.5% <i>◆</i> Link Vào AE888 Mới Nhất 2026 <i>◆</i></span>
+          </div>
+          <div class="marquee-group">
+            <span>Đá Gà Thomo Trực Tiếp <i>◆</i> Nạp Đầu Thưởng 120% <i>◆</i> Rút Tiền Siêu Tốc 2 Phút <i>◆</i> Hỗ Trợ 24/7 Ngân Hàng & Ví MoMo <i>◆</i> Bảo Mật Tuyệt Đối <i>◆</i></span>
+            <span>Sảnh Cược Thể Thao Uy Tín <i>◆</i> Casino Trực Tuyến Sexy Baccarat <i>◆</i> Hoàn Trả Không Giới Hạn 1.5% <i>◆</i> Link Vào AE888 Mới Nhất 2026 <i>◆</i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="n">SV388</div>
+          <div class="t">ĐÁ GÀ THOMO</div>
+        </div>
+        <div class="stat">
+          <div class="n">2 Phút</div>
+          <div class="t">NẠP &amp; RÚT</div>
+        </div>
+        <div class="stat">
+          <div class="n">24/7</div>
+          <div class="t">HỖ TRỢ 24/7</div>
+        </div>
+      </div>
+
+      <!-- 快速導航 -->
+      <div class="toc">
+        <div class="toc-title">ĐIỀU HƯỚNG NHANH</div>
+        <div class="toc-grid">
+          <a href="./games/"><i>▸</i><span>Đại Sảnh Game</span></a>
+          <a href="./features/"><i>▸</i><span>Khuyến Mãi</span></a>
+          <a href="./guides/"><i>▸</i><span>Kinh Nghiệm</span></a>
+          <a href="./faq/"><i>▸</i><span>Câu Hỏi Thường Gặp</span></a>
+          <a href="./about/"><i>▸</i><span>Bảo Mật & Giấy Phép</span></a>
+          <a href="#info"><i>▸</i><span>Thông Số Nền Tảng</span></a>
+          <a href="#about"><i>▸</i><span>Giới Thiệu AE888</span></a>
+          <a class="track-outbound" href="javascript:void(0);"><i>▸</i><span>Nhận 100K Free</span></a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 熱門遊戲大類 -->
+  <section id="games">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">DANH MỤC TRÒ CHƠI</div>
+        <h2>SẢNH CƯỢC <em>HÀNG ĐẦU</em> TẠI AE888</h2>
+        <p style="color:#4b5563;">Trải nghiệm các bộ môn cá cược đỉnh cao với tỷ lệ trả thưởng cao nhất thị trường Việt Nam.</p>
+      </div>
+
+      <div class="games">
+        
+         <a class="game track-outbound" data-href="https://www.ae888.com/promotions/258510d5-0b56-4417-a4a7-e3c8b5cd0c97" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B1.webp" alt="Đá Gà SV388 Thomo">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>ĐÁ GÀ SV388</h3><div class="genre">THOMO CPC7 & CPC9</div></div>
+            <div class="play">CƯỢC NGAY ›</div>
+          </div>
+        </a>
+
+        <a class="game track-outbound" data-href="https://www.ae888.com/promotions/9f8ce59b-c9a7-409c-a13d-8e64f366fd1b" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B2.webp" alt="Casino Trực Tuyến Sexy Baccarat">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>CASINO ONLINE</h3><div class="genre">SEXY BACCARAT / DG / EVO</div></div>
+            <div class="play">VÀO BÀN ›</div>
+          </div>
+        </a>
+
+        <a class="game track-outbound" data-href="https://www.ae888.com/promotions/bd6c84b9-1bad-46b9-bcc0-86b815413df8" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B3.webp" alt="Nổ Hũ Slot Game">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>NỔ HŨ - SLOTS</h3><div class="genre">PG SOFT & JILI JACKPOT</div></div>
+            <div class="play">QUAY NGAY ›</div>
+          </div>
+        </a>
+
+        <a class="game track-outbound" data-href="https://www.ae888.com/promotions/d6758f6e-ab4a-45b3-9e62-a463bb54c985" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B4.webp" alt="Cá Cược Thể Thao SABA">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>THỂ THAO SABA</h3><div class="genre">NGOẠI HẠNG ANH & C1</div></div>
+            <div class="play">XEM KÈO ›</div>
+          </div>
+        </a>
+
+        
+        <a class="game track-outbound" data-href="https://www.ae888.com/promotions/b4ff6e11-cab3-48a1-994b-e11f9873491b" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B5.webp" alt="Bắn Cá Đổi Thưởng">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>BẮN CÁ ĐỔI THƯỞNG</h3><div class="genre">JDB & CQ9 1000X BOSS</div></div>
+            <div class="play">SĂN CÁ ›</div>
+          </div>
+        </a>
+
+      
+        <a class="game track-outbound" data-href="https://www.ae888.com/promotions/13b5a0eb-79da-4104-b980-fec6166c9031" href="javascript:void(0);">
+          <div class="cover">
+            <img src="B6.webp" alt="Xổ Số Lô Đề Online">
+          </div>
+          <div class="game-body">
+            <div class="info"><h3>XỔ SỐ - LÔ ĐỀ</h3><div class="genre">3 MIỀN BẮC TRUNG NAM 1 ĂN 99.5</div></div>
+            <div class="play">ĐẶT CƯỢC ›</div>
+          </div>
+        </a>
+      </div>
+
+      <div style="text-align:center; margin-top:28px;">
+        <a class="btn btn-ghost" href="./games/" style="padding:14px 32px; font-size:1.05rem;">
+          KHÁM PHÁ TOÀN BỘ SẢNH GAME AE888 ›
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 大平台特色 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">ƯU ĐIỂM NỔI BẬT</div>
+        <h2>VÌ SAO NÊN CHỌN <em>NHÀ CÁI AE888</em></h2>
+      </div>
+
+      <div class="feat-grid">
+        <div class="feat">
+          <svg class="feat-svg" viewBox="0 0 24 24"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          <h3>Nạp Đầu Đá Gà 120%</h3>
+          <p>Tặng ngay 120% cho thành viên mới nạp tiền cược đá gà và casino lần đầu.</p>
+        </div>
+
+        <div class="feat">
+          <svg class="feat-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <h3>Nạp Rút Siêu Tốc 2 Phút</h3>
+          <p>Hỗ trợ đầy đủ ngân hàng nội địa Việt Nam, ví điện tử MoMo, ViettelPay và USDT an toàn.</p>
+        </div>
+
+        <div class="feat">
+          <svg class="feat-svg" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21l4-12M12 21L8 9"/></svg>
+          <h3>Hoàn Trả Mỗi Ngày 1.5%</h3>
+          <p>Không giới hạn tiền cược, hoàn tiền tự động vào tài khoản mỗi ngày cho tất cả hội viên.</p>
+        </div>
+
+        <div class="feat">
+          <svg class="feat-svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h3>Bảo Mật Chuẩn Quốc Tế</h3>
+          <p>Hệ thống mã hóa dữ liệu 256-bit SSL, đảm bảo thông tin cá nhân của người chơi an toàn tuyệt đối.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="info">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">THÔNG SỐ NỀN TẢNG</div>
+        <h2>TIÊU CHUẨN <em>VẬN HÀNH CHÍNH THỨC</em></h2>
+      </div>
+
+      <div class="infotable">
+        <div class="inforow">
+          <div class="infolabel">Thị Trường Trọng Điểm</div>
+          <div class="infoval">Việt Nam (Hỗ trợ tiền tệ VNĐ, Ngân hàng nội địa, Ví MoMo, USDT)</div>
+        </div>
+        <div class="inforow">
+          <div class="infolabel">Bản Quyền Trực Tiếp</div>
+          <div class="infoval">Sảnh Đá Gà Thomo SV388 Chính Thức (Bồ Gà CPC1, CPC2, CPC7, CPC9)</div>
+        </div>
+        <div class="inforow">
+          <div class="infolabel">Công Nghệ Bảo Mật</div>
+          <div class="infoval">TLS 1.3 / Mã hóa chuẩn tài chính 256-Bit SSL / Chứng chỉ Quốc tế PAGCOR</div>
+        </div>
+        <div class="inforow">
+          <div class="infolabel">Chăm Sóc Khách Hàng</div>
+          <div class="infoval">Hỗ trợ trực tuyến 24/7 qua Livechat, Telegram và Hotline hỗ trợ người Việt</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO  -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">GIỚI THIỆU NHÀ CÁI</div>
+        <h2>AE888 – THƯƠNG HIỆU CÁ CƯỢC TRỰC TUYẾN <em>UY TÍN HÀNG ĐẦU VIỆT NAM</em></h2>
+      </div>
+
+      <div class="prose">
+        <h3>Điểm Đến Cá Cược Đẳng Cấp Cho Cược Thủ Việt</h3>
+        <p>
+          <strong>AE888</strong> (hay còn gọi là AE388, AE8888) là một trong những nhà cái cá cược trực tuyến lâu đời và uy tín nhất tại khu vực Đông Nam Á, đặc biệt tại thị trường Việt Nam. Được cấp phép hoạt động hợp pháp bởi các tổ chức quản lý cờ bạc quốc tế uy tín, AE888 khẳng định vị thế vững chắc nhờ hệ thống sản phẩm đa dạng và tính minh bạch tuyệt đối.
+        </p>
+        <p>
+          Điểm nhấn tạo nên tên tuổi của AE888 chính là sảnh <strong>đá gà Thomo trực tiếp</strong> hợp tác cùng SV388. Người chơi có thể theo dõi hàng trăm trận đấu gà kịch tính mỗi ngày từ các bồ gà danh tiếng như CPC7 và CPC9 với chất lượng truyền phát Full HD sắc nét, âm thanh sống động và tỷ lệ cược cạnh tranh nhất.
+        </p>
+        <p>
+          Bên cạnh đá gà, AE888 còn mang đến hệ sinh thái giải trí đỉnh cao: sảnh cược thể thao SABA với hàng ngàn kèo bóng đá Ngoại Hạng Anh, Cúp C1; sảnh casino trực tuyến với các Dealer nóng bỏng tại Sexy Baccarat; hàng ngàn tựa game nổ hũ nổ jackpot cực lớn từ PG Soft và JILI; cùng các trò chơi bắn cá đổi thưởng, xổ số lô đề 1 ăn 99.5 hấp dẫn. Hệ thống nạp rút tự động xử lý chỉ trong 2 phút, đảm bảo mang đến trải nghiệm mượt mà, tiện lợi và an toàn nhất cho người chơi.
+        </p>
+      </div>
+
+      <div style="text-align: center; margin-top: 32px;">
+        <a class="btn btn-ghost" href="./about/" style="padding: 14px 32px; font-size: 1.02rem;">
+          XÁC MINH GIẤY PHÉP VÀ CHÍNH SÁCH BẢO MẬT AE888 ›
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- (FAQ) -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">HỎI ĐÁP THƯỜNG GẶP</div>
+        <h2>GIẢI ĐÁP MỌI <em>THẮC MẮC CỦA NGƯỜI CHƠI</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>1. Đăng ký tài khoản tại AE888 có mất phí không?</h3>
+          <p>Việc đăng ký tài khoản tại AE888 hoàn toàn miễn phí. Bạn chỉ cần cung cấp số điện thoại và thông tin cơ bản là có thể tham gia trải nghiệm ngay trong vòng 30 giây.</p>
+        </div>
+        <div class="faq-item">
+          <h3>2. Xem đá gà trực tiếp Thomo tại AE888 có bị giật lag không?</h3>
+          <p>AE888 sử dụng hệ thống máy chủ đặt tại các trung tâm dữ liệu hàng đầu cùng mạng phân phối nội dung Cloudflare, đảm bảo đường truyền đá gà trực tiếp chuẩn HD mượt mà, không giật lag trên cả điện thoại 4G/5G.</p>
+        </div>
+        <div class="faq-item">
+          <h3>3. Thời gian nạp và rút tiền tại nhà cái AE888 là bao lâu?</h3>
+          <p>Hệ thống thanh toán của AE888 xử lý tự động 24/7. Giao dịch nạp tiền thường hoàn tất trong 1 phút và rút tiền về tài khoản ngân hàng chỉ từ 2 đến 5 phút.</p>
+        </div>
+        <div class="faq-item">
+          <h3>4. Link vào AE888 khi bị nhà mạng chặn như thế nào?</h3>
+          <p>Hệ thống tự động điều hướng sang các tên miền phụ chính thức và an toàn của AE888. Bạn có thể lưu trang thông tin này để luôn cập nhật link vào mới nhất không bị chặn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部轉化 -->
+  <section id="final">
+    <div class="wrap">
+      <div class="final-cta">
+        <h2>SẴN SÀNG THAM GIA<br><em>CÙNG NHÀ CÁI AE888?</em></h2>
+        <p>
+          Đăng ký tài khoản ngay hôm nay để nhận ưu đãi nạp đầu 120% và trải nghiệm các trận đá gà Thomo đỉnh cao nhất Châu Á!
+        </p>
+        <a class="btn btn-primary btn-large track-outbound" href="javascript:void(0);">
+          ĐĂNG KÝ VÀ NHẬN THƯỞNG NGAY ›
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to Top" title="Back to Top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+    <svg viewBox="0 0 24 24"><path d="M18 15 L12 9 L6 15"/><path d="M12 9 L12 21"/></svg>
+  </button>
+
+  <!-- 頁尾 -->
+  <footer>
+    <div class="wrap">
+      <div class="f-links">
+        <a href="javascript:void(0);">Trang Chủ</a>
+        <a href="./games/">Trò Chơi</a>
+        <a href="./features/">Khuyến Mãi</a>
+         <a href="./guides/">Hướng Dẫn</a>
+        <a href="./faq/">Đặc Quyền VIP</a>
+      </div>
+      <div style="max-width: 820px; margin: 18px auto; line-height: 1.6; font-size: 0.85rem; color: #4b5563;">
+        AE888 cung cấp các dịch vụ giải trí cá cược trực tuyến hợp pháp bao gồm đá gà Thomo, thể thao, casino trực tuyến, xổ số và nổ hũ. Chúng tôi cam kết mang đến sân chơi công bằng, minh bạch và an toàn cho cộng đồng cược thủ.
+      </div>
+      <div style="font-size: 0.8rem; color: #6b7280;">
+        © 2026 AE888 · Nền Tảng Cá Cược Trực Tuyến Hàng Đầu Châu Á · Chơi Có Trách Nhiệm · 18+ Only
+      </div>
+    </div>
+  </footer>
+
+  <!-- 輪播與點擊跳轉腳本 -->
+  <script>
+    function getFinalTargetUrl(customUrl) {
+      const defaultRegisterUrl = "https://www.ae888.com/signup";
+      const targetBase = (customUrl && customUrl.trim() !== "") ? customUrl.trim() : defaultRegisterUrl;
+      const targetObj = new URL(targetBase, window.location.origin);
+      const currentParams = new URLSearchParams(window.location.search);
+      currentParams.forEach((val, key) => {
+        if (!targetObj.searchParams.has(key)) targetObj.searchParams.set(key, val);
+      });
+      return targetObj.toString();
+    }
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function toggleMenu() {
+      if (!mobileMenu) return;
+      const isOpen = mobileMenu.classList.toggle('active');
+      if (menuToggle) {
+        menuToggle.innerHTML = isOpen ? '<span>ĐÓNG</span> <span>✕</span>' : '<span>MENU</span> <span>☰</span>';
+      }
+    }
+    if (menuToggle) menuToggle.addEventListener('click', toggleMenu);
+
+    document.addEventListener('click', function(e) {
+      const target = e.target.closest('.track-outbound');
+      if (!target) return;
+      e.preventDefault();
+      if (window.fbq) {
+        try { fbq('track', 'ViewContent', { content_name: 'AE888_Portal_Click' }); } catch (err) {}
+      }
+      const customHref = target.getAttribute('data-href') || "";
+      const destination = getFinalTargetUrl(customHref);
+      setTimeout(function() { window.location.href = destination; }, 150);
+    });
+
+    (function() {
+      const glow = document.getElementById('cursor-glow');
+      if (window.matchMedia('(hover: none)').matches || !glow) return;
+      document.addEventListener('mousemove', function(e) {
+        glow.style.left = e.clientX + 'px';
+        glow.style.top  = e.clientY + 'px';
+      });
+    })();
+
+    (function() {
+      const track = document.getElementById('carouselTrack');
+      const container = document.getElementById('heroCarousel');
+      const dotsContainer = document.getElementById('carouselDots');
+      if (!track || !container) return;
+
+      const slides = track.querySelectorAll('.carousel-slide');
+      let currentIndex = 0;
+      let timer = null;
+
+      slides.forEach((_, i) => {
+        const dot = document.createElement('div');
+        dot.classList.add('carousel-dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+      });
+
+      function updateDots() {
+        const dots = dotsContainer.querySelectorAll('.carousel-dot');
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+      }
+
+      function goToSlide(index) {
+        currentIndex = index;
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        updateDots();
+      }
+
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % slides.length;
+        goToSlide(currentIndex);
+      }
+
+      timer = setInterval(nextSlide, 4000);
+      container.addEventListener('mouseenter', () => clearInterval(timer));
+      container.addEventListener('mouseleave', () => timer = setInterval(nextSlide, 4000));
+    })();
+
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    if (backToTopBtn) {
+      window.addEventListener('scroll', function() {
+        const scrollPos = window.pageYOffset || document.documentElement.scrollTop || 0;
+        if (scrollPos > 350) backToTopBtn.classList.add('show');
+        else backToTopBtn.classList.remove('show');
+      });
+    }
+  </script>
+</body>
+</html>
